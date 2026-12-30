@@ -1,2 +1,2 @@
 # Beacon_Hub
-Offline emergency communication hub on an ESP32: chat, help requests, announcements and voice calls over local Wi-Fi, with no internet or mobile network.
+Beacon Hub is an emergency communication system for times when internet and mobile networks are down. An ESP32 creates its own Wi-Fi network, and people nearby join it from their phones and open Beacon in a browser, with no app to install. They can **chat**, ask for or offer help, report community issues, receive announcements and **call** a volunteer Keeper. Beacon Hub is a prototype and not a certified emergency system.
