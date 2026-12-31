@@ -65,7 +65,7 @@ Browsers may block the microphone on a plain `http` address. In Chrome on the ph
 
 - This is a prototype, not a certified emergency system.
 - Range is limited to the ESP32's Wi-Fi coverage.
-- Only a few phones can connect at once (the WebSockets library allows 5 by default).
+- Only a few phones can connect at once for now.
 
 ## Future enhancements
 
